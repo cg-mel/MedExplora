@@ -1,0 +1,21 @@
+{
+  "name": "medexplora-frontend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.3.0",
+    "vuetify": "^3.3.0",
+    "three": "^0.158.0",
+    "@tweenjs/tween.js": "^23.1.0",
+    "vue-router": "^4.2.5"
+  },
+  "devDependencies": {
+    "vite": "^4.4.0",
+    "@vitejs/plugin-vue": "^4.3.0"
+  }
+}
